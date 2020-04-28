@@ -121,12 +121,12 @@ The CountVectorizer provides a simple way to both tokenize a collection of text 
 
 •	Compared Number of Characters in the fake post and real post by considering  several parameters(Company profile, Description, Requirements, Benefits)
 ![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(13).png)
-![](![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(14).png))
-![](![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(15).png))
-![](![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(16).png))
-![](![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(17).png))
-![](![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(18).png))
-![](![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(19).png))
+![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(14).png)
+![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(15).png)
+![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(16).png)
+![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(17).png)
+![](https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(18).png)
+![]((https://github.com/harithab22/PythonProjectModule1/raw/master/Screenshots/screenshots/Screenshot%20(19).png))
 
 
 Here, we observed the distribution of words in Requirements/Benefits/Description of the fake and real post are similar.
@@ -167,7 +167,7 @@ We observed simple Logistic Regression model performed well as  we got AUC mean 
 ![](https://github.com/harithab22/PythonProjectModule1/blob/master/Screenshots/screenshots/Screenshot%20(28).png)
 ![](https://github.com/harithab22/PythonProjectModule1/blob/master/Screenshots/screenshots/Screenshot%20(29).png)
 
-Here, we observed by applying simple 2 layer sequential neural network on Glove features we got AUC  score of 0.81 which is less than CountVec.
+Here, we observed by applying simple 2 layer sequential neural network on Glove features we got AUC  score of 0.84 which is same as CountVec.
 
 **5.Simple Bert Implementation**
 
