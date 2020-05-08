@@ -79,7 +79,8 @@ The model utilizes the main beneﬁt of count data — the ability to capture gl
 
 ## **3.Countvec Technique :**
 
-The CountVectorizer provides a simple way to both tokenize a collection of text documents and build a vocabulary of known words, but also to encode new documents using that vocabulary.
+The CountVectorizer provides a simple way to both tokenize a collection of text documents and build a vocabulary of known words, but also to encode new documents using that vocabulary.It provides a powerful way to extract and represent features from the text data. It allows you to control your n-gram size, perform custom preprocessing, custom tokenization, eliminate stop words and limit vocabulary size
+With CountVectorizer we are converting raw text to a numerical vector representation of words and n-grams. This makes it easy to directly use this representation as features (signals) our tasks such as for text classification and clustering.
 
 **Advantages :**
 
@@ -144,6 +145,17 @@ Fake post has less words in the company profile while real post has more words.
 
 •	Tokenizer: Applied tokenizer5 and removed stop words belonging to English words .
 ![](https://github.com/harithab22/PythonProjectModule1/blob/master/Screenshots/screenshots/Screenshot%20(23).png)
+## **3.Countvec Technique :**
+
+The CountVectorizer provides a simple way to both tokenize a collection of text documents and build a vocabulary of known words, but also to encode new documents using that vocabulary.It provides a powerful way to extract and represent features from the text data. It allows you to control your n-gram size, perform custom preprocessing, custom tokenization, eliminate stop words and limit vocabulary size
+How it works:
+With CountVectorizer we are converting raw text to a numerical vector representation of words and n-grams. This makes it easy to directly use this representation as features (signals) our tasks such as for text classification and clustering.
+
+**Advantages :**
+
+•	CountVectorizer is used to transform a corpora of text to a vector of term / token counts. 
+
+•	It also provides the capability to preprocess your text data prior to generating the vector representation making it a highly flexible feature representation module for text.
 
 
 **3.Baseline Model :**
@@ -153,9 +165,34 @@ Fake post has less words in the company profile while real post has more words.
 ![](https://github.com/harithab22/PythonProjectModule1/blob/master/Screenshots/screenshots/Screenshot%20(25).png)
 •	Applied  Count Vectorizer Model 
 
-We observed simple Logistic Regression model performed well as  we got AUC mean score of 0.85.
+We observed simple Logistic Regression model performed well as  we got AUC mean score of 0.85. AUC, or Area Under Curve, is a metric for binary classification
+**Disadvantages:**!
+
+•	The count vectorizer  focus only on the count, they just only take care of how many times a word appeared in the corpus , they just don’t care about the order .
+
+•	This model leads to a few problems mainly that common words like “a”,”the”,”and”,”an” etc will appear most of the time and other words that carry the topic information of your document will be less frequent. For instance if you’re training a classifier to identify documents related to AI you don’t want it to learn words like “a” and “the” because they’ll be in every single document (both related to AI and not related documents). Furthermore the number of occurrences for these non topic bearing terms will be significantly higher than any other term. This will force them to have the highest weight in the model simply due to their high occurrence .
 
 **4.GloVe Model:**
+## 2. Glove Technique 
+GloVe stands for global vectors for word representation. It is an unsupervised learning algorithm developed by Stanford for generating word embeddings by aggregating global word-word co-occurrence matrix from a corpus
+How it works:
+The GloVe model learns word vectors by examining word co-occurrences within a text corpus. Before we train the actual model, we need to construct a co-occurrence matrix X, where a cell Xij is a “strength” which represents how often the word i appears in the context of the word j. We run through our corpus just once to build the matrix X, and from then on use this co-occurrence data in place of the actual corpus. We will construct our model based only on the values collected in X
+
+ **Advantages:**
+
+•	Fast training
+
+•	Scalable to huge corpora
+
+•	Good performance even with small corpus, and small vectors
+
+•	Early stopping. We can stop training when improvements become small.
+
+•	Learning semantics and grammar information, taking into account the context of the words, and the information of the global corpus
+
+•	The resulting word vector dimension is small, saving storage and computing resources
+
+•	Versatile, can be applied to variousNLP In the mission
 
 •	we used GloVe pretrained corpus model to represent our words. It is available in 3 varieties :50D ,100D and 200 Dimensional. We  tried  200 D here.
 ![](https://github.com/harithab22/PythonProjectModule1/blob/master/Screenshots/screenshots/Screenshot%20(26).png)
