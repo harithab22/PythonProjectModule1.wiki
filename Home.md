@@ -148,10 +148,10 @@ Fake post has less words in the company profile while real post has more words.
 ## **3.Countvec Technique :**
 
 The CountVectorizer provides a simple way to both tokenize a collection of text documents and build a vocabulary of known words, but also to encode new documents using that vocabulary.It provides a powerful way to extract and represent features from the text data. It allows you to control your n-gram size, perform custom preprocessing, custom tokenization, eliminate stop words and limit vocabulary size
-How it works:
+## **How it works:**
 With CountVectorizer we are converting raw text to a numerical vector representation of words and n-grams. This makes it easy to directly use this representation as features (signals) our tasks such as for text classification and clustering.
 
-**Advantages :**
+**Why CountVec :**
 
 •	CountVectorizer is used to transform a corpora of text to a vector of term / token counts. 
 
@@ -178,7 +178,7 @@ GloVe stands for global vectors for word representation. It is an unsupervised l
 How it works:
 The GloVe model learns word vectors by examining word co-occurrences within a text corpus. Before we train the actual model, we need to construct a co-occurrence matrix X, where a cell Xij is a “strength” which represents how often the word i appears in the context of the word j. We run through our corpus just once to build the matrix X, and from then on use this co-occurrence data in place of the actual corpus. We will construct our model based only on the values collected in X
 
- **Advantages:**
+ **why Glove:**
 
 •	Fast training
 
