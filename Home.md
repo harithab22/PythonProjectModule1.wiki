@@ -175,7 +175,7 @@ We observed simple Logistic Regression model performed well as  we got AUC mean 
 **4.GloVe Model:**
 ## 2. Glove Technique 
 GloVe stands for global vectors for word representation. It is an unsupervised learning algorithm developed by Stanford for generating word embeddings by aggregating global word-word co-occurrence matrix from a corpus
-How it works:
+## **How it works:**
 The GloVe model learns word vectors by examining word co-occurrences within a text corpus. Before we train the actual model, we need to construct a co-occurrence matrix X, where a cell Xij is a “strength” which represents how often the word i appears in the context of the word j. We run through our corpus just once to build the matrix X, and from then on use this co-occurrence data in place of the actual corpus. We will construct our model based only on the values collected in X
 
  **why Glove:**
