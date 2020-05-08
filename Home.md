@@ -88,11 +88,11 @@ With CountVectorizer we are converting raw text to a numerical vector representa
 
 •	It also provides the capability to preprocess your text data prior to generating the vector representation making it a highly flexible feature representation module for text.
 
-**Disadvantages:**!
+##**Disadvantages:**!
 
 •	The count vectorizer  focus only on the count, they just only take care of how many times a word appeared in the corpus , they just don’t care about the order .
 
-•	This model leads to a few problems mainly that common words like “a”,”the”,”and”,”an” etc will appear most of the time and other words that carry the topic information of your document will be less frequent. For instance if you’re training a classifier to identify documents related to AI you don’t want it to learn words like “a” and “the” because they’ll be in every single document (both related to AI and not related documents). Furthermore the number of occurrences for these non topic bearing terms will be significantly higher than any other term. This will force them to have the highest weight in the model simply due to their high occurrence .
+•	This model leads to a few problems mainly that common words like “a”,”the”,”and”,”an” etc will appear most of the time and other words that carry the topic information of our document will be less frequent. For instance if you’re training a classifier to identify documents related to AI you don’t want it to learn words like “a” and “the” because they’ll be in every single document (both related to AI and not related documents). 
 
 ## **EXECUTION INSTRUCTIONS**
 
@@ -170,7 +170,7 @@ We observed simple Logistic Regression model performed well as  we got AUC mean 
 
 •	The count vectorizer  focus only on the count, they just only take care of how many times a word appeared in the corpus , they just don’t care about the order .
 
-•	This model leads to a few problems mainly that common words like “a”,”the”,”and”,”an” etc will appear most of the time and other words that carry the topic information of your document will be less frequent. For instance if you’re training a classifier to identify documents related to AI you don’t want it to learn words like “a” and “the” because they’ll be in every single document (both related to AI and not related documents). Furthermore the number of occurrences for these non topic bearing terms will be significantly higher than any other term. This will force them to have the highest weight in the model simply due to their high occurrence .
+•	This model leads to a few problems mainly that common words like “a”,”the”,”and”,”an” etc will appear most of the time and other words that carry the topic information of your document will be less frequent. For instance if you’re training a classifier to identify documents related to AI you don’t want it to learn words like “a” and “the” because they’ll be in every single document (both related to AI and not related documents). 
 
 **4.GloVe Model:**
 ## 2. Glove Technique 
@@ -205,6 +205,15 @@ The GloVe model learns word vectors by examining word co-occurrences within a te
 ![](https://github.com/harithab22/PythonProjectModule1/blob/master/Screenshots/screenshots/Screenshot%20(29).png)
 
 Here, we observed by applying simple 2 layer sequential neural network on Glove features we got AUC  score of 0.84 which is same as CountVec.
+**Disadvantages:**
+
+•	Uses a lot of memory: the fastest way to construct a term-cooccurrence matrix is to keep it in RAM as a hash map and perform cooccurrence increments in a global manner
+
+•	Sometimes quite sensitive to initial learning rate
+
+•	Words and vectors are one-to-one relationships that do not solve the problem of polysemous words
+
+•	Glove is also a static model. Although it is versatile, it cannot be dynamically optimized for specific tasks.
 
 **5.Simple Bert Implementation**
 
